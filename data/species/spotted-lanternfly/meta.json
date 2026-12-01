@@ -1,5 +1,5 @@
 {
-  "records_fetched": "2026-11-01",
+  "records_fetched": "2026-12-01",
   "name": "Lycorma delicatula",
   "common": "Spotted lanternfly",
   "gbif_taxon_key": 5157899,
@@ -10,10 +10,10 @@
     "occurrenceStatus": "PRESENT",
     "country": "US"
   },
-  "records_in_contiguous_us": 71715,
+  "records_in_contiguous_us": 74797,
   "records_without_year_not_downloaded": 12,
-  "records_outside_contiguous_us_counties": 863,
-  "map_points": 14240,
+  "records_outside_contiguous_us_counties": 913,
+  "map_points": 14590,
   "map_point_cell_deg": 0.05,
   "note": "Built from the GBIF search API. This snapshot has no DOI. Before publishing, request a GBIF download with the same filters and cite its DOI."
 }
